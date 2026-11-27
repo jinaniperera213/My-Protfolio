@@ -8,16 +8,73 @@
       <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav aria-label="Main navigation">
-        <a href="#home" class="logo">MyName</a>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <button id="theme-toggle" aria-label="Toggle dark or light theme">🌙</button>
-    </nav>
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="#home" class="logo">MyName</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" aria-label="Toggle dark or light theme">🌙</button>
+        </nav>
+    </header>   
+
+    <main>
+        <!--Home-->
+        <section id="home">
+            <h1>Hi, I'm <span>Jinani Perera</span></h1>
+            <p>Web Developer</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </section>
+
+        <!--About-->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>hhhhhhhghgfg</p>
+        </section>
+
+        <!--Skills-->
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <article class="skill">HTML5</article>
+                <article class="skill">CSS3</article>
+                <article class="skill">JavaScript</article>
+            </div>
+        </section>
+
+        <!--Projects-->
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div id="repo-list" class="projects-grid">
+                <p>Loading...</p>
+            </div>
+        </section>
+
+        <!--Contact-->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email:maliperera132@gmail.com</p>
+        </section>
+    </main>
+        <!--Modal-->
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-content">
+            <button id="modal-close" aria-label="Close">&times;</button>
+            <h3 id="modal-title"></h3>
+            <p id="modal-desc"></p>
+            <a id="modal-link" href="#" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+    </div>
+
+    <!--Footer-->
+    <footer>
+        <p>&copy;2026 Jinani Perera. All rights reserved.</p>
+    </footer>
+   
+    <script src="script.js"></script>
     
 </body>
 </html>
